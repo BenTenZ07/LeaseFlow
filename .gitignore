@@ -1,0 +1,21 @@
+
+# Compiled Java files
+target/
+out/
+bin/
+
+# Maven generated classpath
+cp.txt
+
+# SQLite database
+database/*.db
+database/*.db-shm
+database/*.db-wal
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
